@@ -1,4 +1,6 @@
 146.LRU Cache
+
+
 	class LRUCache extends LinkedHashMap<Integer,Integer>{
 		private int capacity;
 		public LRUCache(int capacity){
@@ -16,7 +18,11 @@
 			return size()>capacity;
 		}
 	}
+
+
 56.Merge Intervals
+
+
 	class Solution{
 		public int[ ][ ] merge(int[ ][ ]intervals){
 			Arrays.sort(intervals, new Comparator<int [ ]>{
