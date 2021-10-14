@@ -1,4 +1,4 @@
-146.LRU Cache
+### 146.LRU Cache
 
 
 	class LRUCache extends LinkedHashMap<Integer,Integer>{
@@ -18,9 +18,7 @@
 			return size()>capacity;
 		}
 	}
-
-
-56.Merge Intervals
+### 56.Merge Intervals
 
 
 	class Solution{
@@ -39,6 +37,5 @@
 			}		
 
 )
-			
 		} 
 	}
